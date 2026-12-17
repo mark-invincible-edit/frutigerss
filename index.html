@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <title>Roblox Server Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">R</span><span>SERVER DIRECTORY</span></a>
+      <span class="live"><i></i> LIVE DIRECTORY</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">COMMUNITY SERVER INDEX</p>
+      <h1>Find a server.<br><span>Drop into the game.</span></h1>
+      <p class="sub">Experiences reporting from their active Roblox servers.</p>
+      <div class="stats">
+        <div><strong id="server-count">—</strong><small>ACTIVE SERVERS</small></div>
+        <div><strong id="player-count">—</strong><small>PLAYERS ONLINE</small></div>
+        <div><strong id="game-count">—</strong><small>EXPERIENCES</small></div>
+      </div>
+    </section>
+
+    <section class="directory">
+      <div class="section-head">
+        <div><p class="eyebrow">THE DIRECTORY</p><h2>Reported servers</h2></div>
+        <button id="refresh" class="refresh" type="button">↻ <span>Refresh</span></button>
+      </div>
+      <div id="status" class="status">Connecting to directory…</div>
+      <div id="servers" class="server-grid"></div>
+      <div id="empty" class="empty" hidden>
+        <div class="empty-icon">⌁</div>
+        <h3>No servers have checked in yet</h3>
+        <p>Once an enabled Roblox server reports in, it will appear here.</p>
+      </div>
+    </section>
+    <footer><span>ROBLOX SERVER DIRECTORY</span><span>Updates automatically</span></footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
